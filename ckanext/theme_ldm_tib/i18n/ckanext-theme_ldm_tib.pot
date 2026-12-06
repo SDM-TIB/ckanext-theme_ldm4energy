@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: ckanext-theme_ldm_tib 1.1.1\n"
+"Project-Id-Version: ckanext-theme_ldm_tib 2.0.0\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-10 15:01+0100\n"
+"POT-Creation-Date: 2026-12-06 16:40+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1556,20 +1556,20 @@ msgstr ""
 msgid "groups"
 msgstr ""
 
-#: ckanext/theme_ldm_tib/templates/package/snippets/resources_list.html:15
+#: ckanext/theme_ldm_tib/templates/package/snippets/resources_list.html:29
 msgid "Data and Resources"
 msgstr ""
 
-#: ckanext/theme_ldm_tib/templates/package/snippets/resources_list.html:29
+#: ckanext/theme_ldm_tib/templates/package/snippets/resources_list.html:47
 msgid "This is an imported dataset. For details on files and resources visit the source:"
 msgstr ""
 
-#: ckanext/theme_ldm_tib/templates/package/snippets/resources_list.html:35
+#: ckanext/theme_ldm_tib/templates/package/snippets/resources_list.html:53
 #, python-format
 msgid "This dataset has no data, %(link_start)swhy not add some?%(link_end)s"
 msgstr ""
 
-#: ckanext/theme_ldm_tib/templates/package/snippets/resources_list.html:40
+#: ckanext/theme_ldm_tib/templates/package/snippets/resources_list.html:58
 msgid "This dataset has no data"
 msgstr ""
 
