@@ -25,7 +25,9 @@
     {% set github_link %}<a href="https://github.com/SDM-TIB/LDM_Docker" title="GitHub" target="_blank" class="external-link-new-window">{{ _("GitHub repository") }}</a>{% endset %}
     {% trans tib_link=tib_link, github_link=github_link %}More info about the LDM project can be found on the {{ tib_link }} and the last updated code in the {{ github_link }}.{% endtrans %}
 </p>
+{% if h.tibtheme_support_email() %}
 <p>
-    {% set contact_link %}<a href="mailto:service.ldm@tib.eu">service.ldm@tib.eu</a>{% endset %}
+    {% set contact_link %}{{ h.tibtheme_support_email_link() }}{% endset %}
     {% trans contact_link=contact_link %}Please, contact us at {{ contact_link }} if you have comments or questions.{% endtrans %}
 </p>
+{% endif %}

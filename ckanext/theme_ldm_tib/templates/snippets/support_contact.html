@@ -1,0 +1,19 @@
+{#
+  Support contact of the service.
+  Single source for the support address; configure it with
+  `tibtheme.support_email` in ckan.ini. Nothing is rendered as long as the
+  option is not set. The address is not part of the markup as plain text,
+  see h.tibtheme_support_email_link().
+
+  Parameters:
+    heading (bool, default true): show the label "Support"
+    label (bool, default false): show the label "Email"
+#}
+{% set support_mail = h.tibtheme_support_email() %}
+{% if support_mail %}
+<p class="support-contact">
+  {% if heading is not defined or heading %}<strong>{{ _('Support') }}:</strong>{% endif %}
+  {% if label %}{{ _("Email") }}: {% endif %}{{ h.tibtheme_support_email_link() }}<br>
+  {{ _('We aim to respond to support requests within 48 hours (working days).') }}
+</p>
+{% endif %}

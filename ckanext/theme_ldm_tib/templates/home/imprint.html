@@ -28,6 +28,11 @@
                 {{ _("Phone") }}: +49 511 762-2268<br>
                 {{ _("Email") }}: <a href="mailto:information@tib.eu">information@tib.eu</a>
             </p>
+            {% if h.tibtheme_support_email() %}
+            <p><b>{{ _("Support") }}:</b></p>
+            <p>{{ _("For questions or problems regarding this service, please contact the support team of the Leibniz Data Manager.") }}</p>
+            {% snippet 'snippets/support_contact.html', heading=false, label=true %}
+            {% endif %}
             <p><b>{{ _("VAT (sales tax) registration number") }}:</b></p>
             <p>DE 214931803</p>
             <p><b>{{ _("Editorial Office") }}:</b></p>

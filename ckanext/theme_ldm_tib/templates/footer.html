@@ -7,6 +7,12 @@
     {% endif %}
 {% endblock %}
 
+{% block footer_support_mail_js %}
+    {% if h.tibtheme_support_email() %}
+        {% asset 'ckanext-theme_ldm_tib/support_mail-js' %}
+    {% endif %}
+{% endblock %}
+
 <footer class="site-footer">
     <div class="container">
         {% block footer_content %}
@@ -22,6 +28,9 @@
                     <li>
                         <ul class="list-unstyled">
                             <li><a href="{{ h.url_for('home.about') }}">{{ _('About {0}').format(g.site_title) }}</a></li>
+                            {% if h.tibtheme_support_email() %}
+                                <li>{{ _('Support') }}: {{ h.tibtheme_support_email_link() }}</li>
+                            {% endif %}
                         </ul>
                         <ul class="list-unstyled">
                             {% set api_url = 'http://docs.ckan.org/en/{0}/api/'.format(g.ckan_doc_version) %}
@@ -48,6 +57,9 @@
                     <ul class="list-unstyled">
                         {% block footer_links %}
                             <li><a href="{{ h.url_for('home.about') }}">{{ _('About {0}').format(g.site_title) }}</a></li>
+                            {% if h.tibtheme_support_email() %}
+                                <li>{{ _('Support') }}: {{ h.tibtheme_support_email_link() }}</li>
+                            {% endif %}
                         {% endblock %}
                     </ul>
                     <ul class="list-unstyled">

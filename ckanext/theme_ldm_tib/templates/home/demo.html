@@ -35,10 +35,12 @@
                 <a href="https://service.tib.eu/ldmservice/dataset/example-ldm-api-implementation"><img src="{{ h.url_for_static('images/demo/API_JupyterNotebook.png') }}" class="demo-img" alt="{{ _('Jupyter Notebook') }}" title="{{ _('Jupyter Notebook') }}"/></a>
             </li>
         </ul>
+        {% if h.tibtheme_support_email() %}
         {%- set contact_link -%}
-        <a href="mailto:service.ldm@tib.eu">service.ldm@tib.eu</a>
+        {{ h.tibtheme_support_email_link() }}
         {%- endset -%}
         <p>{%- trans contact_link=contact_link -%}Please, contact us at {{ contact_link }} if you have comments or questions.{%- endtrans -%}</p>
+        {% endif %}
 
         <div style="padding-top: 30px;">
             <h2>{{ _("RDM Services in the LDM") }}</h2>

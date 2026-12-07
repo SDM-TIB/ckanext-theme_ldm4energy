@@ -87,14 +87,16 @@
             {%- endtrans -%}
         </p>
 
+        {% if h.tibtheme_support_email() %}
         {%- set contact_link -%}
-        <a href="mailto:service.ldm@tib.eu">service.ldm@tib.eu</a>
+        {{ h.tibtheme_support_email_link() }}
         {%- endset -%}
         <p>
             {%- trans contact_link=contact_link -%}
                 Please, contact us at {{ contact_link }} if you have comments or questions.
             {%- endtrans -%}
         </p>
+        {% endif %}
 
         {% if not h.tibtheme_styled_footer_enabled() and h.tibtheme_is_TIBservice_instance() %}
             <div class="ldm_about_foot">
