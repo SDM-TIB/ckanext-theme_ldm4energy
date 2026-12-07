@@ -1,3 +1,7 @@
+# v2.1.0 - 2026-12-07
+- Display the file size of resources
+- Display the overall size of datasets
+
 # v2.0.0 - 2026-11-10
 - Use CKAN translation pipeline instead of duplicated pages
 - Improve generation of internal URLs for links
