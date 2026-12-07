@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ckanext-theme_ldm_tib 1.1.1\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-06 16:40+0100\n"
-"PO-Revision-Date: 2026-12-06 16:40+0100\n"
+"POT-Creation-Date: 2026-12-07 22:42+0100\n"
+"PO-Revision-Date: 2026-12-07 22:42+0100\n"
 "Last-Translator: Philipp D. Rohde\n"
 "Language: de\n"
 "Language-Team: de\n"
@@ -40,39 +40,50 @@ msgstr "Sonderbedingungen"
 msgid "Data Protection"
 msgstr "Datenschutz"
 
-#: ckanext/theme_ldm_tib/plugin.py:28
+#: ckanext/theme_ldm_tib/plugin.py:30
 msgid "Dataset"
 msgstr "Datensatz"
 
-#: ckanext/theme_ldm_tib/plugin.py:29
+#: ckanext/theme_ldm_tib/plugin.py:31
 msgid "Imported Dataset"
 msgstr "Importierter Datensatz"
 
-#: ckanext/theme_ldm_tib/plugin.py:30
+#: ckanext/theme_ldm_tib/plugin.py:32
 msgid "GitHub"
 msgstr "GitHub"
 
-#: ckanext/theme_ldm_tib/plugin.py:31
+#: ckanext/theme_ldm_tib/plugin.py:33
 msgid "Service"
 msgstr "Service"
 
-#: ckanext/theme_ldm_tib/templates/footer.html:24
-#: ckanext/theme_ldm_tib/templates/footer.html:50
+#: ckanext/theme_ldm_tib/plugin.py:110
+msgid "Send an email to the support team"
+msgstr "E-Mail an das Support-Team senden"
+
+#: ckanext/theme_ldm_tib/templates/footer.html:30
+#: ckanext/theme_ldm_tib/templates/footer.html:59
 msgid "About {0}"
 msgstr "Über {0}"
 
-#: ckanext/theme_ldm_tib/templates/footer.html:28
-#: ckanext/theme_ldm_tib/templates/footer.html:56
+#: ckanext/theme_ldm_tib/templates/footer.html:32
+#: ckanext/theme_ldm_tib/templates/footer.html:61
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:32
+#: ckanext/theme_ldm_tib/templates/snippets/support_contact.html:15
+msgid "Support"
+msgstr "Support"
+
+#: ckanext/theme_ldm_tib/templates/footer.html:37
+#: ckanext/theme_ldm_tib/templates/footer.html:68
 msgid "CKAN API"
 msgstr "CKAN API"
 
-#: ckanext/theme_ldm_tib/templates/footer.html:29
-#: ckanext/theme_ldm_tib/templates/footer.html:57
+#: ckanext/theme_ldm_tib/templates/footer.html:38
+#: ckanext/theme_ldm_tib/templates/footer.html:69
 msgid "CKAN Association"
 msgstr "CKAN Association"
 
-#: ckanext/theme_ldm_tib/templates/footer.html:38
-#: ckanext/theme_ldm_tib/templates/footer.html:74
+#: ckanext/theme_ldm_tib/templates/footer.html:47
+#: ckanext/theme_ldm_tib/templates/footer.html:86
 #, python-format
 msgid "Powered by %(ckan_link)s"
 msgstr "Eingesetzte Software ist %(ckan_link)s"
@@ -383,9 +394,10 @@ msgstr "Telefon"
 #: ckanext/theme_ldm_tib/templates/home/data_privacy.html:32
 #: ckanext/theme_ldm_tib/templates/home/data_privacy.html:41
 #: ckanext/theme_ldm_tib/templates/home/imprint.html:29
-#: ckanext/theme_ldm_tib/templates/home/imprint.html:36
-#: ckanext/theme_ldm_tib/templates/home/imprint.html:37
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:41
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:42
 #: ckanext/theme_ldm_tib/templates/home/special_conditions_LDM.html:33
+#: ckanext/theme_ldm_tib/templates/snippets/support_contact.html:16
 #: ckanext/theme_ldm_tib/templates/user/edit_user_form.html:10
 #: ckanext/theme_ldm_tib/templates/user/new_user_form.html:24
 msgid "Email"
@@ -676,10 +688,10 @@ msgstr "Unterstützt sowohl GET- als auch POST-Anfragen"
 msgid "All available APIs can be found in this %(github_link)s repository."
 msgstr "Alle verfügbaren APIs finden Sie in diesem %(github_link)s-Repository."
 
-#: ckanext/theme_ldm_tib/templates/home/api.html:94
-#: ckanext/theme_ldm_tib/templates/home/demo.html:41
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:41
-#: ckanext/theme_ldm_tib/templates/home/snippets/about_text_default.html:30
+#: ckanext/theme_ldm_tib/templates/home/api.html:95
+#: ckanext/theme_ldm_tib/templates/home/demo.html:42
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:46
+#: ckanext/theme_ldm_tib/templates/home/snippets/about_text_default.html:31
 #, python-format
 msgid "Please, contact us at %(contact_link)s if you have comments or questions."
 msgstr ""
@@ -1345,19 +1357,19 @@ msgstr ""
 msgid "Jupyter Notebook"
 msgstr "Jupyter Notebook"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:44
+#: ckanext/theme_ldm_tib/templates/home/demo.html:46
 msgid "RDM Services in the LDM"
 msgstr "FDM-Services im LDM"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:55
+#: ckanext/theme_ldm_tib/templates/home/demo.html:57
 msgid "Wikidata Explorer Feature"
 msgstr "Funktion des Wikidata-Explorers"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:56
+#: ckanext/theme_ldm_tib/templates/home/demo.html:58
 msgid "Extend your dataset with information from Wikidata"
 msgstr "Erweitern Sie Ihren Datensatz mit Informationen aus Wikidata"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:63
+#: ckanext/theme_ldm_tib/templates/home/demo.html:65
 msgid ""
 "With this feature the user is able to extend CSV datasets with existing "
 "information in the Wikidata KG. The tool applies entity linking to all "
@@ -1370,33 +1382,33 @@ msgstr ""
 "ermöglicht es dem Nutzer, die extrahierten Entitäten zur Erweiterung des "
 "Datensatzes zu verwenden."
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:64
-#: ckanext/theme_ldm_tib/templates/home/demo.html:91
-#: ckanext/theme_ldm_tib/templates/home/demo.html:118
-#: ckanext/theme_ldm_tib/templates/home/demo.html:147
-#: ckanext/theme_ldm_tib/templates/home/demo.html:174
+#: ckanext/theme_ldm_tib/templates/home/demo.html:66
+#: ckanext/theme_ldm_tib/templates/home/demo.html:93
+#: ckanext/theme_ldm_tib/templates/home/demo.html:120
+#: ckanext/theme_ldm_tib/templates/home/demo.html:149
+#: ckanext/theme_ldm_tib/templates/home/demo.html:176
 msgid "Here below is a demo video of how the tool works:"
 msgstr ""
 "Nachfolgend finden Sie ein Demo-Video, das die Funktionsweise des Tools "
 "veranschaulicht:"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:68
-#: ckanext/theme_ldm_tib/templates/home/demo.html:95
-#: ckanext/theme_ldm_tib/templates/home/demo.html:122
-#: ckanext/theme_ldm_tib/templates/home/demo.html:151
-#: ckanext/theme_ldm_tib/templates/home/demo.html:178
+#: ckanext/theme_ldm_tib/templates/home/demo.html:70
+#: ckanext/theme_ldm_tib/templates/home/demo.html:97
+#: ckanext/theme_ldm_tib/templates/home/demo.html:124
+#: ckanext/theme_ldm_tib/templates/home/demo.html:153
+#: ckanext/theme_ldm_tib/templates/home/demo.html:180
 msgid "Your browser does not support the video tag."
 msgstr "Ihr Browser unterstützt das Video-Tag nicht."
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:82
+#: ckanext/theme_ldm_tib/templates/home/demo.html:84
 msgid "Federated Search"
 msgstr "Föderierte Suche"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:83
+#: ckanext/theme_ldm_tib/templates/home/demo.html:85
 msgid "Retrieve answers from multiple ORKGs in a single query"
 msgstr "Antworten aus mehreren ORKGs in einer einzigen Abfrage abrufen"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:90
+#: ckanext/theme_ldm_tib/templates/home/demo.html:92
 msgid ""
 "This feature enables users to execute SPARQL queries over a federation of"
 " ORKGs, i.e., retrieving answers from multiple KGs with a single query. "
@@ -1410,17 +1422,17 @@ msgstr ""
 "Antworten aus den entsprechenden KGs ab. Der Verbund umfasst unter "
 "anderem das LDM KG und das ORKG."
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:109
+#: ckanext/theme_ldm_tib/templates/home/demo.html:111
 msgid "Enhancing Links between ORKG KGs"
 msgstr "Stärkung der Verbindungen zwischen den ORKG KGs"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:110
+#: ckanext/theme_ldm_tib/templates/home/demo.html:112
 msgid "Describe a dataset and its relations with scientific articles"
 msgstr ""
 "Beschreiben Sie einen Datensatz und dessen Zusammenhänge mit "
 "wissenschaftlichen Artikeln"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:117
+#: ckanext/theme_ldm_tib/templates/home/demo.html:119
 msgid ""
 "By adding the DOI of the paper that defines the dataset to the LDM, a "
 "link to the corresponding paper in the ORKG will be added to the dataset."
@@ -1429,15 +1441,15 @@ msgstr ""
 "wird, zum LDM wird dem Datensatz ein Link zum entsprechenden Artikel in "
 "der ORKG hinzugefügt."
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:138
+#: ckanext/theme_ldm_tib/templates/home/demo.html:140
 msgid "Live Code"
 msgstr "Live-Code"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:139
+#: ckanext/theme_ldm_tib/templates/home/demo.html:141
 msgid "Creating, sharing, and executing live code interactively"
 msgstr "Live-Code interaktiv erstellen, teilen und ausführen"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:146
+#: ckanext/theme_ldm_tib/templates/home/demo.html:148
 msgid ""
 "This feature enables users to create, share, and execute live code "
 "interactively. We use JupyterHub, which allows multiple users to use the "
@@ -1452,15 +1464,15 @@ msgstr ""
 "Datenanalyse und die Visualisierung von Code-Ausgaben. Darüber hinaus "
 "eignet sie sich ideal für den Unterricht und die Datenwissenschaft."
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:165
+#: ckanext/theme_ldm_tib/templates/home/demo.html:167
 msgid "Datasets Comparison"
 msgstr "Vergleich von Datensätzen"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:166
+#: ckanext/theme_ldm_tib/templates/home/demo.html:168
 msgid "Compare data across multiple datasets"
 msgstr "Daten aus mehreren Datensätzen vergleichen"
 
-#: ckanext/theme_ldm_tib/templates/home/demo.html:173
+#: ckanext/theme_ldm_tib/templates/home/demo.html:175
 msgid ""
 "This feature enables users to compare the data of multiple CSV datasets. "
 "The feature allows the users to analyze the combined data in a table. "
@@ -1526,24 +1538,32 @@ msgstr "Ministerium für Wissenschaft und Kultur des Landes Niedersachsen"
 msgid "Contact"
 msgstr "Kontakt"
 
-#: ckanext/theme_ldm_tib/templates/home/imprint.html:31
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:33
+msgid ""
+"For questions or problems regarding this service, please contact the "
+"support team of the Leibniz Data Manager."
+msgstr ""
+"Bei Fragen oder Problemen zu diesem Dienst wenden Sie sich bitte an das "
+"Support-Team des Leibniz Data Manager."
+
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:36
 #: ckanext/theme_ldm_tib/templates/home/special_conditions_LDM.html:35
 msgid "VAT (sales tax) registration number"
 msgstr "Umsatzsteuer-Identifikationsnummer"
 
-#: ckanext/theme_ldm_tib/templates/home/imprint.html:33
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:38
 msgid "Editorial Office"
 msgstr "Redaktion"
 
-#: ckanext/theme_ldm_tib/templates/home/imprint.html:35
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:40
 msgid "Responsible for the content according to § 18 Abs. 2 MStV"
 msgstr "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV"
 
-#: ckanext/theme_ldm_tib/templates/home/imprint.html:39
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:44
 msgid "Copyright"
 msgstr "Urheberrechtshinweis"
 
-#: ckanext/theme_ldm_tib/templates/home/imprint.html:40
+#: ckanext/theme_ldm_tib/templates/home/imprint.html:45
 msgid ""
 "The layout of this website is protected under copyright, as are the "
 "graphics and all other contents contained in the website."
@@ -1596,7 +1616,7 @@ msgstr ""
 msgid "Registering to the platform"
 msgstr "Registrierung auf der Plattform"
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:22
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:23
 #, python-format
 msgid ""
 "In case an organization or group wants to be added to LDM, the "
@@ -1611,7 +1631,20 @@ msgstr ""
 "Administrator-Benutzerin für ihn oder sie einzurichten. Dazu senden Sie "
 "bitte eine E-Mail an %(contact_link)s."
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:23
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:25
+msgid ""
+"In case an organization or group wants to be added to LDM, the "
+"responsible or representative must contact LDM's sysadmin asking for the "
+"creation of the organization or group in the system and creation of an "
+"administrator user to it."
+msgstr ""
+"Wenn eine Organisation oder Gruppe zu LDM hinzugefügt werden soll, muss "
+"sich der oder die Verantwortliche bzw. der Vertreter oder die Vertreterin"
+" an die Systemadministration von LDM wenden, um die Organisation oder "
+"Gruppe im System anzulegen und einen Administrator-Benutzer oder eine "
+"Administrator-Benutzerin für ihn oder sie einzurichten."
+
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:27
 msgid ""
 "After receiving the request, LDM's System Administrators will create the "
 "Organization and Groups and assign an \"Administrator\" user to them. A "
@@ -1624,7 +1657,7 @@ msgstr ""
 "registrierter Benutzer oder Benutzerin kann keine Datensätze erstellen, "
 "bis ihm oder ihr eine Rolle zugewiesen wird."
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:26
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:30
 #, python-format
 msgid ""
 "%(bs)sOrganizations%(be)s are controlling which users can add, update and"
@@ -1641,7 +1674,7 @@ msgstr ""
 "Organisation erstellen und die Datensätze, die zu dieser Organisation "
 "gehören, bearbeiten und veröffentlichen."
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:27
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:31
 #, python-format
 msgid ""
 "%(bs)sGroups%(be)s are about curation – collecting datasets together into"
@@ -1662,7 +1695,7 @@ msgstr ""
 "Gruppe bearbeiten. In Gruppen können Datensätze zu bestimmten Themen wie "
 "\"Klima\" zusammengetragen werden."
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:28
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:32
 msgid ""
 "LDM allows administrator users to add members (users) to "
 "organizations/groups with three kind of roles:"
@@ -1671,39 +1704,39 @@ msgstr ""
 "Organisationen/Gruppen hinzuzufügen und drei Arten von Rollen zu "
 "vergeben:"
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:29
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:33
 msgid "For organizations"
 msgstr "Für Organisationen"
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:31
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:35
 msgid "Member – can see the organization's private datasets"
 msgstr "Mitglied - kann die privaten Datensätze der Organisation sehen"
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:32
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:36
 msgid "Editor – can edit and publish datasets"
 msgstr "Editor - kann Datensätze bearbeiten und veröffentlichen"
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:33
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:37
 msgid "Admin – can add, remove and change roles for organization members"
 msgstr ""
 "Admin - kann Rollen für Organisationsmitglieder hinzufügen, entfernen und"
 " ändern"
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:35
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:39
 msgid "For groups"
 msgstr "Für Gruppen"
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:37
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:41
 msgid "Member – can add/remove datasets from groups"
 msgstr "Mitglied - kann Datensätze von Gruppen hinzufügen und entfernen"
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:38
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:42
 msgid "Admin – can edit group information, as well as manage group's members."
 msgstr ""
 "Admin - kann die Gruppeninformationen bearbeiten und Gruppenmitglieder "
 "verwalten."
 
-#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:40
+#: ckanext/theme_ldm_tib/templates/home/ldm_register.html:44
 msgid ""
 "To be able to add members to organizations/groups the new user must ask "
 "the administrator user her/his addition bringing her/his email and "
@@ -2656,6 +2689,12 @@ msgstr[1] "{number} Organisationen gefunden"
 #: ckanext/theme_ldm_tib/templates/snippets/search_result_text.html:42
 msgid "No organizations found"
 msgstr "Keine Organisationen gefunden"
+
+#: ckanext/theme_ldm_tib/templates/snippets/support_contact.html:17
+msgid "We aim to respond to support requests within 48 hours (working days)."
+msgstr ""
+"Wir bemühen uns, Support-Anfragen innerhalb von 48 Stunden (an Werktagen)"
+" zu beantworten."
 
 #: ckanext/theme_ldm_tib/templates/snippets/tib_legal_notices.html:2
 msgid "Legal Notices"
