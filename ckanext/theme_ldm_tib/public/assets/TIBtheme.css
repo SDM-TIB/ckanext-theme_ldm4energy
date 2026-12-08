@@ -12,11 +12,7 @@ a.consent-link {
   margin-bottom: 10px;
 }
 .account-masthead {
-<<<<<<< HEAD:ckanext/TIBtheme/public/assets/TIBtheme.css
     background-color: #4BA0AF !important;
-=======
-  background-color: #29AB87 !important;
->>>>>>> 3b5965453667985e6fecbed058a959d9422ef57a:ckanext/theme_ldm_tib/public/assets/TIBtheme.css
 }
 /* The "bubble" containing the number of new notifications. */
 .account-masthead .account .notifications a span {
@@ -94,12 +90,8 @@ a.consent-link {
 @media (min-width: 768px) {
   .main {
     padding-top: 45px;
-<<<<<<< HEAD:ckanext/TIBtheme/public/assets/TIBtheme.css
     /* background: #eee url("../../base/images/bg.png"); */
     background-color: #4BA0AF !important;
-=======
-    background-color: #29AB87 !important;
->>>>>>> 3b5965453667985e6fecbed058a959d9422ef57a:ckanext/theme_ldm_tib/public/assets/TIBtheme.css
   }
 }
 .masthead {
@@ -151,11 +143,7 @@ a.consent-link {
   background-color: rgb(61, 61, 61) !important;
 }
 .homepage{
-<<<<<<< HEAD:ckanext/TIBtheme/public/assets/TIBtheme.css
 	background-color:#4BA0AF !important;
-=======
-  background-color: #29AB87 !important;
->>>>>>> 3b5965453667985e6fecbed058a959d9422ef57a:ckanext/theme_ldm_tib/public/assets/TIBtheme.css
 }
 @media (min-width: 768px) {
   .hero {
@@ -171,21 +159,13 @@ a.consent-link {
   height: 30px;
 }
 .img-responsive {
-<<<<<<< HEAD:ckanext/TIBtheme/public/assets/TIBtheme.css
   height: 88px !important;
   object-fit: contain;
 }
 
 .site-logo {
-      margin-top:10px;
-      max-width: 120px !important;
-=======
-  min-height: 88px !important;
-}
-.site-logo {
-  margin-top: 10px;
-  max-width: 115px !important;
->>>>>>> 3b5965453667985e6fecbed058a959d9422ef57a:ckanext/theme_ldm_tib/public/assets/TIBtheme.css
+  margin-top:10px;
+  max-width: 120px !important;
 }
 .header_ldm_logo_bar {
   margin-bottom: -21px;
@@ -195,12 +175,8 @@ a.consent-link {
    ==================================== */
 .site-footer,
 body {
-<<<<<<< HEAD:ckanext/TIBtheme/public/assets/TIBtheme.css
   background: #b9afaf url("../../base/images/bg.png");
   background-color:#055F82;
-=======
-  background: #296f56 url("../../../base/images/bg.png");
->>>>>>> 3b5965453667985e6fecbed058a959d9422ef57a:ckanext/theme_ldm_tib/public/assets/TIBtheme.css
 }
 /* The text in the footer. */
 .site-footer,
@@ -264,23 +240,14 @@ img.object-type {
   margin-bottom: 10px;
 }
 .dataset-item {
-<<<<<<< HEAD:ckanext/TIBtheme/public/assets/TIBtheme.css
-    border-bottom: 1px dotted #444b42 !important;
-    border-radius:10px;
-=======
   border-bottom: 1px dotted #444b42 !important;
-  border-radius: 22px;
->>>>>>> 3b5965453667985e6fecbed058a959d9422ef57a:ckanext/theme_ldm_tib/public/assets/TIBtheme.css
+  border-radius:10px;
 }
 .dataset-item:last-of-type {
   border-bottom: none !important;
   margin-bottom: 0 !important;
   padding-bottom: 0 !important;
 }
-<<<<<<< HEAD:ckanext/TIBtheme/public/assets/TIBtheme.css
-
-=======
->>>>>>> 3b5965453667985e6fecbed058a959d9422ef57a:ckanext/theme_ldm_tib/public/assets/TIBtheme.css
 .wrapper{
   background-color: #ffffffab !important;
 }
@@ -300,16 +267,9 @@ img.object-type {
 .toolbar .breadcrumb a {
   color: #e1e1e1;
 }
-<<<<<<< HEAD:ckanext/TIBtheme/public/assets/TIBtheme.css
-
 .tag-list{
-	background-color:#055F82;
-	border-radius:22px;
-=======
-.tag-list {
-  background-color: #40826D;
-  border-radius: 22px;
->>>>>>> 3b5965453667985e6fecbed058a959d9422ef57a:ckanext/theme_ldm_tib/public/assets/TIBtheme.css
+  background-color:#055F82;
+  border-radius:22px;
 }
 .page-header {
   background-color: transparent;
