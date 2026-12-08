@@ -6,16 +6,16 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: ckanext-theme_ldm_tib 2.1.0\n"
+"Project-Id-Version: ckanext-theme_ldm_tib 3.1.0-n4e\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-07 22:42+0100\n"
+"POT-Creation-Date: 2026-12-08 21:41+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.10.3\n"
+"Generated-By: Babel 2.7.0\n"
 
 #: ckanext/theme_ldm_tib/actions.py:25 ckanext/theme_ldm_tib/templates/user/new_user_form.html:8
 msgid "The Special Conditions have to be accepted."
@@ -53,26 +53,25 @@ msgstr ""
 msgid "Send an email to the support team"
 msgstr ""
 
-#: ckanext/theme_ldm_tib/templates/footer.html:30 ckanext/theme_ldm_tib/templates/footer.html:59
+#: ckanext/theme_ldm_tib/templates/footer.html:29
+msgid "NFDI4Energy is funded by DFG Project Number 501865131"
+msgstr ""
+
+#: ckanext/theme_ldm_tib/templates/footer.html:41
 msgid "About {0}"
 msgstr ""
 
-#: ckanext/theme_ldm_tib/templates/footer.html:32 ckanext/theme_ldm_tib/templates/footer.html:61 ckanext/theme_ldm_tib/templates/home/imprint.html:32
+#: ckanext/theme_ldm_tib/templates/footer.html:43 ckanext/theme_ldm_tib/templates/home/imprint.html:32
 #: ckanext/theme_ldm_tib/templates/snippets/support_contact.html:15
 msgid "Support"
 msgstr ""
 
-#: ckanext/theme_ldm_tib/templates/footer.html:37 ckanext/theme_ldm_tib/templates/footer.html:68
+#: ckanext/theme_ldm_tib/templates/footer.html:52
 msgid "CKAN API"
 msgstr ""
 
-#: ckanext/theme_ldm_tib/templates/footer.html:38 ckanext/theme_ldm_tib/templates/footer.html:69
-msgid "CKAN Association"
-msgstr ""
-
-#: ckanext/theme_ldm_tib/templates/footer.html:47 ckanext/theme_ldm_tib/templates/footer.html:86
-#, python-format
-msgid "Powered by %(ckan_link)s"
+#: ckanext/theme_ldm_tib/templates/footer.html:68
+msgid "Provided by"
 msgstr ""
 
 #: ckanext/theme_ldm_tib/templates/header.html:4
@@ -122,14 +121,6 @@ msgstr ""
 
 #: ckanext/theme_ldm_tib/templates/header.html:73 ckanext/theme_ldm_tib/templates/home/about.html:3 ckanext/theme_ldm_tib/templates/home/about.html:6
 msgid "About"
-msgstr ""
-
-#: ckanext/theme_ldm_tib/templates/header.html:74 ckanext/theme_ldm_tib/templates/home/demo.html:4 ckanext/theme_ldm_tib/templates/home/demo.html:7
-msgid "Demo"
-msgstr ""
-
-#: ckanext/theme_ldm_tib/templates/header.html:75 ckanext/theme_ldm_tib/templates/home/api.html:4 ckanext/theme_ldm_tib/templates/home/api.html:7
-msgid "API"
 msgstr ""
 
 #: ckanext/theme_ldm_tib/templates/admin/config.html:4
@@ -339,6 +330,10 @@ msgstr ""
 
 #: ckanext/theme_ldm_tib/templates/home/accessibility_statement.html:68
 msgid "You can contact the arbitration office directly at:"
+msgstr ""
+
+#: ckanext/theme_ldm_tib/templates/home/api.html:4 ckanext/theme_ldm_tib/templates/home/api.html:7
+msgid "API"
 msgstr ""
 
 #: ckanext/theme_ldm_tib/templates/home/api.html:13
@@ -831,6 +826,10 @@ msgid ""
 "processing, as well as to rectification or erasure or restriction of processing or – to the extent that such processing is based on your consent – a right of"
 " withdrawal, possibly a right of objection and the right to data portability. Complaints may be lodged with the above-mentioned supervisory authority. You "
 "can contact us at any time for further questions on the subject of personal data."
+msgstr ""
+
+#: ckanext/theme_ldm_tib/templates/home/demo.html:4 ckanext/theme_ldm_tib/templates/home/demo.html:7
+msgid "Demo"
 msgstr ""
 
 #: ckanext/theme_ldm_tib/templates/home/demo.html:14
