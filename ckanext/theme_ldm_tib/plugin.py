@@ -1,4 +1,5 @@
 import logging
+import re
 
 import ckan.lib.helpers as h
 import ckan.plugins as plugins
@@ -7,6 +8,7 @@ from ckan.common import config, request
 from ckan.lib.plugins import DefaultTranslation
 from ckanext.theme_ldm_tib import actions
 from flask import Blueprint
+from markupsafe import escape
 
 log = logging.getLogger(__name__)
 
@@ -32,8 +34,80 @@ DATASET_TYPE_TITLES = {
 }
 
 
+# Obfuscation of e-mail addresses against harvesting by simple crawlers.
+# Characters of the three ranges (0-9 and ".,-+/:", "@A-Z", "a-z") are shifted by the
+# vector; support_mail.js shifts them back when the link is used.
+MAILTO_VECTOR = -4
+MAILTO_RANGES = ((0x2B, 0x3A), (0x40, 0x5A), (0x61, 0x7A))
+
+# Plausibility check for the configured support address
+SUPPORT_EMAIL_PATTERN = re.compile(r'^[^@\s]+@[^@\s]+\.[^@\s]+$')
+
 CKAN_DEFAULT_LOGOS = ('', '/base/images/ckan-logo.png')
 TIB_DEFAULT_LOGO = '/images/nfdi4energy_logo_cut.png'
+
+
+def support_email():
+    """E-mail address of the support channel (``tibtheme.support_email``).
+
+    There is no default. Returns ``None`` if the option is not set (or does not
+    look like an e-mail address); the templates then do not show any support
+    contact.
+    """
+    value = (config.get('tibtheme.support_email') or '').strip()
+    if not value:
+        return None
+    if not SUPPORT_EMAIL_PATTERN.match(value):
+        if 'support_email' not in _warned:
+            _warned.add('support_email')
+            log.warning('tibtheme.support_email is not a valid e-mail address; the support contact is not shown.')
+        return None
+    return value
+
+
+def obfuscate_mailto(address, vector=MAILTO_VECTOR):
+    """Encrypt ``mailto:<address>`` so that the address is not part of the markup.
+
+    This is an obfuscation against simple harvesters and not a security measure.
+    """
+    result = []
+    for char in 'mailto:' + address:
+        code = ord(char)
+        for start, end in MAILTO_RANGES:
+            if start <= code <= end:
+                code = start + (code - start + vector) % (end - start + 1)
+                break
+        result.append(chr(code))
+    return ''.join(result)
+
+
+def obfuscated_mailto_link(address, aria_label=None, css_class=None):
+    """Link to an e-mail address that does not contain the address as plain text.
+
+    The target is stored encrypted in ``data-mailto-token``. The visible text is
+    split up; "@" and "." are added by CSS (``ldm-mail-at`` and ``ldm-mail-dot``).
+    """
+    text = ''.join(
+        '<span class="ldm-mail-at"></span>' if part == '@' else
+        '<span class="ldm-mail-dot"></span>' if part == '.' else
+        str(escape(part))
+        for part in re.split(r'([@.])', address) if part
+    )
+    attributes = 'href="#" data-mailto-token="{}" data-mailto-vector="{}"'.format(
+        escape(obfuscate_mailto(address)), MAILTO_VECTOR)
+    if css_class:
+        attributes += ' class="{}"'.format(escape(css_class))
+    if aria_label:
+        attributes += ' aria-label="{}"'.format(escape(aria_label))
+    return h.literal('<a {}>{}</a>'.format(attributes, text))
+
+
+def support_email_link():
+    """Obfuscated link to the support address; empty if no address is configured."""
+    address = support_email()
+    if not address:
+        return ''
+    return obfuscated_mailto_link(address, aria_label=toolkit._('Send an email to the support team'))
 
 
 def tibimport_available():
@@ -215,6 +289,7 @@ class TibThemePlugin(plugins.SingletonPlugin, DefaultTranslation):
     def update_config_schema(self, schema):
         ignore_missing = toolkit.get_validator('ignore_missing')
         boolean_validator = toolkit.get_validator('boolean_validator')
+        unicode_safe = toolkit.get_validator('unicode_safe')
 
         schema.update({
             # This is a custom configuration option
@@ -225,6 +300,7 @@ class TibThemePlugin(plugins.SingletonPlugin, DefaultTranslation):
             'tibtheme.data_privacy_enabled': [ignore_missing, boolean_validator],
             'tibtheme.imprint_enabled': [ignore_missing, boolean_validator],
             'tibtheme.accessibility_statement_enabled':[ignore_missing, boolean_validator],
+            'tibtheme.support_email': [ignore_missing, unicode_safe],
             'tibimport.updatedatasets_enabled': [ignore_missing, boolean_validator],
         })
 
@@ -248,6 +324,9 @@ class TibThemePlugin(plugins.SingletonPlugin, DefaultTranslation):
             'tibtheme_styled_header_enabled': styled_header_enabled,
             'tibtheme_styled_footer_enabled': styled_footer_enabled,
             'tibtheme_get_site_logo_filename': get_site_logo_filename,
+            'tibtheme_support_email': support_email,
+            'tibtheme_support_email_link': support_email_link,
+            'tibtheme_obfuscated_mailto_link': obfuscated_mailto_link,
             'tibtheme_legal_notices_enabled': legal_notices_enabled,
             'tibtheme_legal_notices_TIB_terms_use_enabled': legal_notices_TIB_terms_use_enabled,
             'tibtheme_special_conditions_LDM_enabled': special_conditions_LDM_enabled,

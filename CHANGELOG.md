@@ -1,3 +1,13 @@
+# v2.2.0 - 2026-12-08
+- Add configurable support contact (`tibtheme.support_email`)
+- Obfuscate support address
+- Describe all configuration options
+- Update German translation
+
+# v2.1.0 - 2026-12-07
+- Display the file size of resources
+- Display the overall size of datasets
+
 # v2.0.0 - 2026-11-10
 - Use CKAN translation pipeline instead of duplicated pages
 - Improve generation of internal URLs for links

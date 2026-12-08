@@ -15,6 +15,11 @@ new_user-js:
   contents:
     - new_user_registration.js
 
+support_mail-js:
+  output: ckanext-theme_ldm_tib/%(version)s_support_mail.js
+  contents:
+    - support_mail.js
+
 cookies_alert-js:
   output: ckanext-theme_ldm_tib/%(version)s_cookies_alert.js
   extra:

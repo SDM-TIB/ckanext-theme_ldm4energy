@@ -16,10 +16,14 @@
         <h2>{{ _("Users, organizations and authorization") }}</h2>
         <p>{{ _("LDM users can register user accounts and log in. Login is not needed to search for and find data, but is needed for all publishing functions: datasets can be created, edited, etc by users with the appropriate permissions. In LDM all research data is managed within Organizations and Groups. An Organization is an institution or entity where the researcher/s is/are affiliated.") }}</p>
         <h2>{{ _("Registering to the platform") }}</h2>
+        {% if h.tibtheme_support_email() %}
         {%- set contact_link -%}
-        <a href="mailto:service.ldm@tib.eu">service.ldm@tib.eu</a>
+        {{ h.tibtheme_support_email_link() }}
         {%- endset -%}
         <p>{% trans contact_link=contact_link %}In case an organization or group wants to be added to LDM, the responsible or representative must contact LDM's sysadmin asking for the creation of the organization or group in the system and creation of an administrator user to it. For this please email {{ contact_link }}.{% endtrans %}</p>
+        {% else %}
+        <p>{% trans %}In case an organization or group wants to be added to LDM, the responsible or representative must contact LDM's sysadmin asking for the creation of the organization or group in the system and creation of an administrator user to it.{% endtrans %}</p>
+        {% endif %}
         <p>{{ _("After receiving the request, LDM's System Administrators will create the Organization and Groups and assign an \"Administrator\" user to them. A new registered user is not able to create datasets until a role is assigned.") }}</p>
         {%- set bs = '<b>' -%}
         {%- set be = '</b>' -%}
@@ -38,7 +42,9 @@
             <li>{{ _("Admin – can edit group information, as well as manage group's members.") }}</li>
         </ul>
         <p>{{ _("To be able to add members to organizations/groups the new user must ask the administrator user her/his addition bringing her/his email and personal data.") }}</p>
+        {% if h.tibtheme_support_email() %}
         <p>{% trans contact_link=contact_link %}Please, contact us at {{ contact_link }} if you have comments or questions.{% endtrans %}</p>
+        {% endif %}
     </div>
 </article>
 {% endblock %}
