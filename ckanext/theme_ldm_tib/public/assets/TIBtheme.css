@@ -515,18 +515,6 @@ label.ur_form_disabled {
   width: 120px;
   margin: 10px;
 }
-.resource-item .resource-size {
-  margin-left: 8px;
-  font-size: 12px;
-  white-space: nowrap;
-}
-#dataset-resources .dataset-size {
-  margin-left: 8px;
-  font-size: 14px;
-  font-weight: normal;
-  white-space: nowrap;
-}
-
 /* ====================================
    Obfuscated e-mail addresses
    (the characters are not part of the markup, see support_mail.js)
