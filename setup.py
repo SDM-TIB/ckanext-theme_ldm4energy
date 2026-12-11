@@ -15,17 +15,17 @@ setup(
     # Versions should comply with PEP440.  For a discussion on single-sourcing
     # the version across setup.py and the project code, see
     # http://packaging.python.org/en/latest/tutorial.html#version
-    version='3.1.0+n4e',
+    version='3.2.0+n4e',
 
-    description='''TIB theme extension for CKAN''',
+    description='''Theme extension for the LDM4Energy''',
     long_description=long_description,
 
     # The project's main homepage.
-    url='https://github.com/SDM-TIB/ckanext-theme_ldm_tib',
+    url='https://github.com/SDM-TIB/ckanext-theme_ldm4energy',
 
     # Author details
-    author='''Mauricio Brunet, Ahmad Sakor, Philipp D. Rohde''',
-    author_email='''Mauricio.Brunet@tib.eu''',
+    author='''Philipp D. Rohde''',
+    author_email='''Philipp.ROhde@tib.eu''',
 
     # Choose your license
     license='AGPL',

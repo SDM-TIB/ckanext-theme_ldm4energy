@@ -1,3 +1,7 @@
+# v2.3.0 - 2016-12-11
+- Remove displaying file size in favor of `ckanext-resourcesize`
+- Update German translation
+
 # v2.2.0 - 2026-12-08
 - Add configurable support contact (`tibtheme.support_email`)
 - Obfuscate support address
